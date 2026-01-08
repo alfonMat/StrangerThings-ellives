@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Stranger Things Fan Page</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@300;400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <h1 class="logo">STRANGER THINGS</h1>
+            <nav class="nav" aria-label="Navegación principal">
+                <button id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="nav-list">☰</button>
+                <ul id="nav-list" class="nav-list" role="menubar">
+                    <li role="none"><a role="menuitem" href="#inicio">Inicio</a></li>
+                    <li role="none"><a role="menuitem" href="#cuenta">Cuenta atrás</a></li>
+                    <li role="none"><a role="menuitem" href="#lore">Lore</a></li>
+                    <li role="none"><a role="menuitem" href="#teorias">Teorías</a></li>
+                    <li role="none"><a role="menuitem" href="#galeria">Galería</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <img src="images/st-logo.jpg" alt="Cartel Stranger Things" class="hero-img" />
+            <div class="hero-overlay">
+                <h2 class="hero-title">Bienvenido al Mundo del Upside Down</h2>
+                <p class="hero-sub">Fan page con lore, teorías y una cuenta atrás especial</p>
+            </div>
+        </section>
+
+        <section id="cuenta" class="container section countdown-section" aria-labelledby="countdown-heading">
+            <h3 id="countdown-heading">Cuenta atrás</h3>
+            <div class="countdown-wrap" role="timer" aria-live="polite" aria-atomic="true">
+                <div id="countdown" class="countdown">
+                    <div class="time-col"><span id="days" class="time-num">0</span><span class="time-label">DÍAS</span>
+                    </div>
+                    <div class="time-col"><span id="hours" class="time-num">00</span><span
+                            class="time-label">HORAS</span></div>
+                    <div class="time-col"><span id="minutes" class="time-num">00</span><span
+                            class="time-label">MIN</span></div>
+                    <div class="time-col"><span id="seconds" class="time-num">00</span><span
+                            class="time-label">SEG</span></div>
+                </div>
+                <p id="countdown-note" class="countdown-note">La cuenta atrás termina el 12 de enero de 2026 a las 00:00
+                    hora local</p>
+            </div>
+        </section>
+
+        <section id="lore" class="container section">
+            <h3>Lore</h3>
+            <div class="lore-grid">
+                <article class="lore-card">
+                    <h4>Origen del Upside Down</h4>
+                    <p>El Upside Down es una dimensión paralela que refleja y corrompe el mundo real. Aquí recopilamos
+                        teorías canónicas y fragmentos de la cronología que conectan experimentos del laboratorio con
+                        anomalías locales.</p>
+                    <button class="toggle-more" aria-expanded="false">Leer más</button>
+                    <div class="more hidden">
+                        <p><strong>Teoría de la fisura</strong> La primera fisura se abrió por un experimento de
+                            resonancia que alteró la estructura cuántica local, creando puntos de anclaje donde la
+                            materia y la biología se transforman.</p>
+                    </div>
+                </article>
+
+                <article class="lore-card">
+                    <h4>Cronología resumida</h4>
+                    <ul>
+                        <li><strong>1970s</strong> Experimentos iniciales en Hawkins.</li>
+                        <li><strong>1983</strong> Primer contacto documentado con el Demogorgon.</li>
+                        <li><strong>1990s</strong> Intentos de contener la fisura.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section id="teorias" class="container section">
+            <h3>Teorías de fans</h3>
+            <div class="theories">
+                <details>
+                    <summary><strong>Teoría 1</strong> El Upside Down es una simulación</summary>
+                    <p>Esta teoría propone que Hawkins es un nodo dentro de una simulación mayor; las anomalías son
+                        errores de renderizado que los científicos intentan corregir.</p>
+                </details>
+
+                <details>
+                    <summary><strong>Teoría 2</strong> La energía psíquica alimenta la fisura</summary>
+                    <p>Los poderes de ciertos individuos actúan como catalizadores; la exposición prolongada amplifica
+                        la inestabilidad dimensional.</p>
+                </details>
+                <section id="teorias-feed" class="container section" aria-labelledby="teorias-heading">
+                    <h3 id="teorias-heading">Feed de teorías</h3>
+
+                    <div class="feed-controls">
+                        <input id="theory-input" type="text" placeholder="Escribe tu teoría (máx 200 caracteres)"
+                            aria-label="Nueva teoría" />
+                        <button id="add-theory" class="btn">Añadir teoría</button>
+
+                        <label for="sort-select" class="sr-only">Ordenar</label>
+                        <select id="sort-select" aria-label="Ordenar teorías">
+                            <option value="top">Más votadas</option>
+                            <option value="new">Más recientes</option>
+                        </select>
+                    </div>
+
+                    <ul id="theories-list" class="theories-list" role="list" aria-live="polite"></ul>
+
+                </section>
+
+            </div>
+        </section>
+
+        <section id="galeria" class="container section">
+            <h3>Galería</h3>
+            <div id="gallery" class="gallery">
+                <img class="gallery-item" src="images/los4.jpg" alt="Poster 1" />
+                <img class="gallery-item" src="images/robin-steve-and-dustin-stranger-things-4k-boncxwx9idsxqauu.jpg" alt="Poster 2" />
+                <img class="gallery-item" src="images/series-stranger-things_69.jpg" alt="Poster 3" />
+            </div>
+            <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-hidden="true">
+                <button id="close-lightbox" class="close" aria-label="Cerrar">×</button>
+                <img id="lightbox-img" src="" alt="Ampliada" />
+            </div>
+        </section>
+    </main>
+        <!-- Controles de música y audio -->
+    <div id="music-banner" class="music-banner" aria-hidden="false">
+        <button id="music-toggle" class="btn" aria-pressed="false">▶ Escuchar música</button>
+        <label class="music-label"><input id="music-autoplay" type="checkbox" /> Reanudar automáticamente</label>
+        <label class="music-label">Vol <input id="music-volume" type="range" min="0" max="1" step="0.01"
+                value="0.6" /></label>
+    </div>
+        <audio id="bg-audio" loop preload="auto" src="images/videoplayback.mp3"></audio>
+
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy;Pagina con copy oficial. Imágenes y música propiedad de sus autores. Créditos en la sección Info.</p>
+        </div>
+    </footer>
+
+
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
